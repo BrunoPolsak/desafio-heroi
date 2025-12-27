@@ -38,7 +38,7 @@ switch(true) {
         break
 }
 
-console.log("O herói " + heroi + " está no nível de " + nivel)
+console.log("O herói " + heroi + " está no nível " + nivel)
 
 
 
